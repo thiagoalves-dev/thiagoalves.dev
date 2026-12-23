@@ -71,7 +71,7 @@ export default defineEventHandler(async (event) => {
 
   const author = {
     name: 'Thiago Alves',
-    email: 'me@thiagoalves.dev',
+    email: 'hi@thiagoalves.dev',
   };
 
   const feed = new Feed({
