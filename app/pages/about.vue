@@ -81,7 +81,7 @@ const socialLinks = [
   { label: 'X', href: 'https://x.com/thiagoalves_dev', icon: resolveComponent('IconX') },
 ];
 
-const email = 'me@thiagoalves.dev';
+const email = 'hi@thiagoalves.dev';
 
 const aboutDescription =
   'Thiago Alves is a software engineer and engineering lead in Austin, Texas, who started out in a small town in southern Brazil and never stopped building.';

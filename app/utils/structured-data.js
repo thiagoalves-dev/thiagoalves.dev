@@ -14,7 +14,7 @@ export function personSchema(siteUrl) {
     url: siteUrl,
     image: `${siteUrl}/images/avatar.jpg`,
     jobTitle: 'Software Engineer and Tech Lead',
-    email: 'mailto:me@thiagoalves.dev',
+    email: 'mailto:hi@thiagoalves.dev',
     address: { '@type': 'PostalAddress', addressLocality: 'Austin', addressRegion: 'TX', addressCountry: 'US' },
     sameAs: SAME_AS,
   };
