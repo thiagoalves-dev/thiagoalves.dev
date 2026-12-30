@@ -184,13 +184,21 @@ useHead({ script: [{ key: 'centre-photo-strip', innerHTML: centrePhotoStrip, tag
 
 onMounted(() => new Function(centrePhotoStrip)());
 
+// The five most recent roles, newest first. Adding a role means dropping the oldest one.
 const resume = [
+  {
+    company: 'Relocity',
+    title: 'Senior Software Engineer',
+    logo: '/images/logos/relocity.png',
+    start: '2026',
+    end: { label: 'Present', dateTime: new Date().getFullYear().toString() },
+  },
   {
     company: 'Contracts Connected',
     title: 'Lead Software Engineer',
     logo: '/images/logos/contracts-connected.png',
     start: '2024',
-    end: { label: 'Present', dateTime: new Date().getFullYear().toString() },
+    end: '2026',
   },
   {
     company: 'Fresh Consulting',
@@ -212,13 +220,6 @@ const resume = [
     logo: '/images/logos/suno.png',
     start: '2020',
     end: '2021',
-  },
-  {
-    company: 'Meu Câmbio',
-    title: 'Tech Lead and Partner',
-    logo: '/images/logos/meu-cambio.png',
-    start: '2017',
-    end: '2020',
   },
 ];
 
